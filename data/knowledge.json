@@ -1,7 +1,7 @@
 {
   "meta": {
     "username": "sandeepkv93",
-    "updated_date": "2026-12-08",
+    "updated_date": "2026-12-09",
     "public_repo_count": 82,
     "flagship_count": 14,
     "sources": [
@@ -135,7 +135,7 @@
     "experience": "Engineering Journey 2015 - Present Snowflake 2022 - Present Senior Software Engineer, Streamlit in Snowflake (SiS) Building a fully managed platform that brings Python application runtimes directly to data inside the Snowflake AI Data Cloud. Focused on containerized execution on Snowpark Container Services, scalability, observability, secure integrations, and developer experience. Microsoft Azure 2019 - 2022 Senior Software Engineer, Azure Compute & Partner Solutions Core contributor to Azure Spot VMs (65% to 95% cluster utilization) and led ML-based Spot replenishment delivering 4x runtime and 5x core consumption ( US12056521B2 ). Later led the generic Resource Provider hosting platform powering 10+ third-party Azure integrations including Datadog, Nginx, Elastic, and Confluent. VMware / Digital Fuel 2015 - 2017 Member of Technical Staff (R&D) Engineered multi-cloud REST adapters for AWS and Azure, dependency-safe deletion frameworks, and led monolith-to-microservice REST architecture transformation on vRealize Business Enterprise. Education Stony Brook University & PES University M.S. in Computer Science , Stony Brook University B.E. in Information Technology , PES University Patent & Publication Applied Cloud Research US Patent: Machine-learning-based replenishment of interruptible workloads in cloud environment (US12056521B2) Publication: DSAdvisor: Facilitating Deeper Inquiry in the Data Structures Course (IEEE LaTiCE 2016)"
   },
   "metrics": {
-    "contributions_yr": 709,
+    "contributions_yr": 710,
     "commits_yr": 524,
     "public_repos": 82,
     "pull_requests": 41,
@@ -184,7 +184,7 @@
       "summary": "Config files for my GitHub profile.",
       "language": "Python",
       "stars": 0,
-      "pushed_at": "2026-12-08",
+      "pushed_at": "2026-12-09",
       "pinned": false,
       "flagship": false,
       "tags": [
@@ -200,7 +200,7 @@
       "summary": "A comprehensive index of all my GitHub repositories, categorized by programming language and topic",
       "language": "Python",
       "stars": 0,
-      "pushed_at": "2026-12-08",
+      "pushed_at": "2026-12-09",
       "pinned": false,
       "flagship": false,
       "tags": []
@@ -213,7 +213,7 @@
       "summary": "Portfolio Website",
       "language": "JavaScript",
       "stars": 0,
-      "pushed_at": "2026-12-07",
+      "pushed_at": "2026-12-08",
       "pinned": false,
       "flagship": false,
       "tags": []
