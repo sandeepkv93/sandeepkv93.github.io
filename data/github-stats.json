@@ -1,13 +1,13 @@
 {
   "username": "sandeepkv93",
   "avatar_url": "https://avatars.githubusercontent.com/u/3814925?u=f5be3011038eb98ff1ffe1e97ffc016f25e53fdf&v=4",
-  "updated_date": "2026-12-09",
+  "updated_date": "2026-12-10",
   "metrics": {
     "contributions_yr": 710,
     "commits_yr": 524,
     "public_repos": 82,
     "pull_requests": 41,
-    "total_stars": 14,
+    "total_stars": 15,
     "followers": 24,
     "years_exp": "11+ yrs"
   },
@@ -52,7 +52,7 @@
       "summary": "Production-ready Go backend starter kit with secure auth and RBAC APIs, Redis rate limiting and abuse controls, observability, and Kubernetes deployment tooling.",
       "language": "Go",
       "language_color": "#00ADD8",
-      "stars": 3,
+      "stars": 4,
       "pushed_at": "2026-02-19",
       "pinned": true,
       "categories": [
