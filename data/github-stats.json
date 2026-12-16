@@ -1,13 +1,13 @@
 {
   "username": "sandeepkv93",
   "avatar_url": "https://avatars.githubusercontent.com/u/3814925?u=f5be3011038eb98ff1ffe1e97ffc016f25e53fdf&v=4",
-  "updated_date": "2026-12-15",
+  "updated_date": "2026-12-16",
   "metrics": {
-    "contributions_yr": 720,
+    "contributions_yr": 721,
     "commits_yr": 525,
     "public_repos": 82,
     "pull_requests": 42,
-    "total_stars": 15,
+    "total_stars": 16,
     "followers": 24,
     "years_exp": "11+ yrs"
   },
@@ -75,7 +75,7 @@
       "summary": "Interactive visual simulations for learning distributed systems algorithms with step-by-step playback controls and in-page theory guides.",
       "language": "TypeScript",
       "language_color": "#3178c6",
-      "stars": 0,
+      "stars": 1,
       "pushed_at": "2026-11-27",
       "pinned": true,
       "categories": [

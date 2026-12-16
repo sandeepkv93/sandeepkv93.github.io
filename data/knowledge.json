@@ -1,7 +1,7 @@
 {
   "meta": {
     "username": "sandeepkv93",
-    "updated_date": "2026-12-15",
+    "updated_date": "2026-12-16",
     "public_repo_count": 82,
     "flagship_count": 14,
     "sources": [
@@ -135,11 +135,11 @@
     "experience": "Engineering Journey 2015 - Present Snowflake 2022 - Present Senior Software Engineer, Streamlit in Snowflake (SiS) Building a fully managed platform that brings Python application runtimes directly to data inside the Snowflake AI Data Cloud. Focused on containerized execution on Snowpark Container Services, scalability, observability, secure integrations, and developer experience. Microsoft Azure 2019 - 2022 Senior Software Engineer, Azure Compute & Partner Solutions Core contributor to Azure Spot VMs (65% to 95% cluster utilization) and led ML-based Spot replenishment delivering 4x runtime and 5x core consumption ( US12056521B2 ). Later led the generic Resource Provider hosting platform powering 10+ third-party Azure integrations including Datadog, Nginx, Elastic, and Confluent. VMware / Digital Fuel 2015 - 2017 Member of Technical Staff (R&D) Engineered multi-cloud REST adapters for AWS and Azure, dependency-safe deletion frameworks, and led monolith-to-microservice REST architecture transformation on vRealize Business Enterprise. Education Stony Brook University & PES University M.S. in Computer Science , Stony Brook University B.E. in Information Technology , PES University Patent & Publication Applied Cloud Research US Patent: Machine-learning-based replenishment of interruptible workloads in cloud environment (US12056521B2) Publication: DSAdvisor: Facilitating Deeper Inquiry in the Data Structures Course (IEEE LaTiCE 2016)"
   },
   "metrics": {
-    "contributions_yr": 720,
+    "contributions_yr": 721,
     "commits_yr": 525,
     "public_repos": 82,
     "pull_requests": 42,
-    "total_stars": 15,
+    "total_stars": 16,
     "followers": 24,
     "years_exp": "11+ yrs"
   },
@@ -184,7 +184,7 @@
       "summary": "Config files for my GitHub profile.",
       "language": "Python",
       "stars": 0,
-      "pushed_at": "2026-12-15",
+      "pushed_at": "2026-12-16",
       "pinned": false,
       "flagship": false,
       "tags": [
@@ -200,7 +200,20 @@
       "summary": "A comprehensive index of all my GitHub repositories, categorized by programming language and topic",
       "language": "Python",
       "stars": 0,
-      "pushed_at": "2026-12-14",
+      "pushed_at": "2026-12-16",
+      "pinned": false,
+      "flagship": false,
+      "tags": []
+    },
+    {
+      "name": "sandeepkv93.github.io",
+      "title": "sandeepkv93.github.io",
+      "url": "https://github.com/sandeepkv93/sandeepkv93.github.io",
+      "demo": "",
+      "summary": "Portfolio Website",
+      "language": "JavaScript",
+      "stars": 0,
+      "pushed_at": "2026-12-15",
       "pinned": false,
       "flagship": false,
       "tags": []
@@ -226,26 +239,13 @@
       ]
     },
     {
-      "name": "sandeepkv93.github.io",
-      "title": "sandeepkv93.github.io",
-      "url": "https://github.com/sandeepkv93/sandeepkv93.github.io",
-      "demo": "",
-      "summary": "Portfolio Website",
-      "language": "JavaScript",
-      "stars": 0,
-      "pushed_at": "2026-12-13",
-      "pinned": false,
-      "flagship": false,
-      "tags": []
-    },
-    {
       "name": "distributed-systems-visualizer",
       "title": "distributed-systems-visualizer",
       "url": "https://github.com/sandeepkv93/distributed-systems-visualizer",
       "demo": "https://sandeepkv93.github.io/distributed-systems-visualizer/",
       "summary": "Interactive visual simulations for learning distributed systems algorithms with step-by-step playback controls and in-page theory guides.",
       "language": "TypeScript",
-      "stars": 0,
+      "stars": 1,
       "pushed_at": "2026-11-27",
       "pinned": true,
       "flagship": true,
