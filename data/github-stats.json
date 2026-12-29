@@ -1,11 +1,11 @@
 {
   "username": "sandeepkv93",
   "avatar_url": "https://avatars.githubusercontent.com/u/3814925?u=f5be3011038eb98ff1ffe1e97ffc016f25e53fdf&v=4",
-  "updated_date": "2026-12-28",
+  "updated_date": "2026-12-29",
   "metrics": {
-    "contributions_yr": 699,
-    "commits_yr": 509,
-    "public_repos": 82,
+    "contributions_yr": 710,
+    "commits_yr": 510,
+    "public_repos": 81,
     "pull_requests": 42,
     "total_stars": 15,
     "followers": 24,
@@ -15,31 +15,31 @@
     {
       "name": "Go",
       "count": 25,
-      "pct": 37.9,
+      "pct": 38.5,
       "color": "#00ADD8"
     },
     {
       "name": "Java",
       "count": 17,
-      "pct": 25.7,
+      "pct": 26.1,
       "color": "#b07219"
     },
     {
       "name": "Python",
-      "count": 12,
-      "pct": 18.2,
+      "count": 11,
+      "pct": 16.9,
       "color": "#3572A5"
     },
     {
       "name": "JavaScript",
       "count": 7,
-      "pct": 10.6,
+      "pct": 10.8,
       "color": "#f1e05a"
     },
     {
       "name": "TypeScript",
       "count": 5,
-      "pct": 7.6,
+      "pct": 7.7,
       "color": "#3178c6"
     }
   ],
