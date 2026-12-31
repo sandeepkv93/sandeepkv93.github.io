@@ -1,7 +1,7 @@
 {
   "meta": {
     "username": "sandeepkv93",
-    "updated_date": "2026-12-30",
+    "updated_date": "2026-12-31",
     "public_repo_count": 81,
     "flagship_count": 14,
     "sources": [
@@ -135,7 +135,7 @@
     "stack": "Core Stack Daily engineering toolkit Languages Go Python Java TypeScript C Cloud & Runtimes Kubernetes & Operators Snowpark Container Services Docker & Linux Bazel Azure & AWS Observability & Data OpenTelemetry Prometheus & Grafana PostgreSQL & DuckDB Redis RabbitMQ Systems & Security Consensus & Sagas gRPC & ConnectRPC OAuth 2.0 & OIDC Retry & Load Simulation Streamlit & React"
   },
   "metrics": {
-    "contributions_yr": 725,
+    "contributions_yr": 734,
     "commits_yr": 512,
     "public_repos": 81,
     "pull_requests": 44,
@@ -184,7 +184,7 @@
       "summary": "Config files for my GitHub profile.",
       "language": "Python",
       "stars": 0,
-      "pushed_at": "2026-12-30",
+      "pushed_at": "2026-12-31",
       "pinned": false,
       "flagship": false,
       "tags": [
@@ -199,6 +199,19 @@
       "demo": "",
       "summary": "A comprehensive index of all my GitHub repositories, categorized by programming language and topic",
       "language": "Python",
+      "stars": 0,
+      "pushed_at": "2026-12-31",
+      "pinned": false,
+      "flagship": false,
+      "tags": []
+    },
+    {
+      "name": "sandeepkv93.github.io",
+      "title": "sandeepkv93.github.io",
+      "url": "https://github.com/sandeepkv93/sandeepkv93.github.io",
+      "demo": "",
+      "summary": "Portfolio Website",
+      "language": "JavaScript",
       "stars": 0,
       "pushed_at": "2026-12-30",
       "pinned": false,
@@ -224,19 +237,6 @@
         "pydub",
         "python3"
       ]
-    },
-    {
-      "name": "sandeepkv93.github.io",
-      "title": "sandeepkv93.github.io",
-      "url": "https://github.com/sandeepkv93/sandeepkv93.github.io",
-      "demo": "",
-      "summary": "Portfolio Website",
-      "language": "JavaScript",
-      "stars": 0,
-      "pushed_at": "2026-12-29",
-      "pinned": false,
-      "flagship": false,
-      "tags": []
     },
     {
       "name": "credit-card-validator",
